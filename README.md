@@ -85,7 +85,7 @@ Access to full catalog of services up to free amounts and USD100 credit
 ## Travel
 
 ### Apprentice Oyster Card (London)
-- [ ] Untested, needs a DA to confirm this is available to us.
+- [x] Tested, confirmed this works for IFCSP DAs
 
 https://tfl.gov.uk/how-to-pay/discounts-and-photocards/apprentice-oyster-photocard
 
